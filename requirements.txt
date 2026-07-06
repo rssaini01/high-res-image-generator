@@ -1,5 +1,5 @@
 # Core dependencies
-Pillow>=12.2.0,<13.0.0
+Pillow>=12.3.0,<13.0.0
 numpy>=2.4.5,<3.0.0
 
 # Optional: For faster Deep Zoom generation
